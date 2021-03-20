@@ -1,1 +1,1 @@
- https://juliano-matos-baby.github.io/Verificador/
+https://juliano-matos.github.io/Verificador/
